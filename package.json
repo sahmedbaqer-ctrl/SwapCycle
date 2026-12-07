@@ -1,0 +1,12 @@
+{
+  "name": "swapcycle",
+  "version": "1.0.0",
+  "description": "SwapCycle - swap physical books with readers near you",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/services.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
