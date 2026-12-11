@@ -328,6 +328,8 @@ test('T33 report a problem needs a reason', () => {
   store.respondToExchange(x.id, true);
   assert.throws(() => store.reportProblem(x.id, ''), /choose a reason/);
   assert.equal(store.reportProblem(x.id, 'Wrong book received', 'Different edition').status, 'problem');
+  // B11: both books are free again after a problem on an accepted swap
+  assert.ok(store.myListings().every((l) => l.status === 'available'));
 });
 
 /* ---------- Feedback and rating ---------- */
