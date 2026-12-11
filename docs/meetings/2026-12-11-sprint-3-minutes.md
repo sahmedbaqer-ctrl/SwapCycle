@@ -75,7 +75,7 @@
 - Formatting the document: Kareem, Sayed Mohammed and Yousef
 - Both groups to finish by Friday, 4 December 2026.
 
-## Meeting 4 – Report check and implementation
+## Meeting 4 – Report check 
 
 **Date:** Saturday, 5 December 2026  
 **Time:** 9:00 PM  
