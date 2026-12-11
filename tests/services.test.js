@@ -20,7 +20,7 @@ function setup() {
   return { store, storage, advance: (ms) => { time += ms; } };
 }
 
-// Two users, each with one book, signed in as Bob at the end
+// Two users, each with one book, signed in as Bob at the end.
 function twoUsers() {
   const ctx = setup();
   const { store } = ctx;
@@ -318,7 +318,7 @@ test('T32 swap completes only when both users confirm handover and receipt', () 
   store.toggleCompletion(x.id, 'received');
   assert.equal(store.getMyExchanges()[0].status, 'completed');
   assert.equal(store.myListings()[0].status, 'swapped');
-  // A problem reported after completion keeps both books swapped
+  // A problem reported after completion keeps both books swapped.
   assert.equal(store.reportProblem(x.id, 'Wrong book received').status, 'problem');
   assert.equal(store.myListings()[0].status, 'swapped');
 });
@@ -331,7 +331,7 @@ test('T33 report a problem needs a reason', () => {
   store.respondToExchange(x.id, true);
   assert.throws(() => store.reportProblem(x.id, ''), /choose a reason/);
   assert.equal(store.reportProblem(x.id, 'Wrong book received', 'Different edition').status, 'problem');
-  // B11: both books are free again after a problem on an accepted swap
+  // B11: both books are free again after a problem on an accepted swap.
   assert.ok(store.myListings().every((l) => l.status === 'available'));
 });
 
