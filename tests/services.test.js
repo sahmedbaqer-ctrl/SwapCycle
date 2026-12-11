@@ -318,6 +318,9 @@ test('T32 swap completes only when both users confirm handover and receipt', () 
   store.toggleCompletion(x.id, 'received');
   assert.equal(store.getMyExchanges()[0].status, 'completed');
   assert.equal(store.myListings()[0].status, 'swapped');
+  // A problem reported after completion keeps both books swapped
+  assert.equal(store.reportProblem(x.id, 'Wrong book received').status, 'problem');
+  assert.equal(store.myListings()[0].status, 'swapped');
 });
 
 test('T33 report a problem needs a reason', () => {
