@@ -11,7 +11,7 @@ const DAY = 24 * 60 * 60 * 1000;
 const FUTURE = new Date(Date.now() + 3 * DAY).toISOString().slice(0, 10);
 const PAST = new Date(Date.now() - 3 * DAY).toISOString().slice(0, 10);
 
-// A fresh store with its own fake storage and a clock we can move forward
+// A fresh store with a unique fake storage and a clock we can move forward.
 function setup() {
   const storage = memoryStorage();
   let time = Date.now();
