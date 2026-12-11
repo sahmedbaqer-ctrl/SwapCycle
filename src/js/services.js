@@ -539,6 +539,8 @@
       const { u, x } = participantExchange(id);
       if (!['accepted', 'completed'].includes(x.status)) fail('You can only report a problem on an accepted or completed swap.');
       if (!PROBLEM_REASONS.includes(reason)) fail('Please choose a reason.');
+      // A problem on an accepted swap ends it, so both books go back to available
+      if (x.status === 'accepted') releaseListings(x);
       x.status = 'problem';
       x.problem = { reportedBy: u.id, reason, details: clean(details).slice(0, 500), at: now() };
       x.closedAt = now();
