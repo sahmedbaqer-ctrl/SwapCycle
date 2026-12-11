@@ -118,7 +118,7 @@
 **Attendees:** All members  
 **Objective:** Final check and submission.
 
-Final checking before submission.
+Final checks before submission.
 
 ## Sprint Retrospective
 
