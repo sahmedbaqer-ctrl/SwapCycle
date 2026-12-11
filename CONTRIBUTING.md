@@ -26,7 +26,7 @@ A story or task is **Done** when:
 - the work is committed and merged into `main` through a reviewed pull request;
 - related documentation in `docs/` is updated;
 - tests for new code pass (from Sprint 2 onwards);
-- the Jira card is moved to Done.
+- Jira card is moved to Done.
 
 ## Where things live
 | Folder | Contents |
